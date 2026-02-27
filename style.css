@@ -1,0 +1,298 @@
+/* General Styles */
+:root {
+    --green: #006400;
+    --gold: #D4AF37;
+    --white: #ffffff;
+    --light-gray: #f4f4f4;
+    --text-color: #333;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    color: var(--text-color);
+    background-color: var(--white);
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h1, h2, h3 {
+    color: var(--green);
+}
+
+/* Header */
+header {
+    background-color: var(--white);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    z-index: 1000;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--green);
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin-left: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: var(--gold);
+}
+
+.btn-demo {
+    background-color: var(--green);
+    color: var(--white);
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 600;
+}
+
+.whatsapp-icon img {
+    width: 30px;
+    margin-left: 10px;
+}
+
+/* Hero Section */
+.hero {
+    background-color: var(--light-gray);
+    padding: 80px 0;
+    display: flex;
+    align-items: center;
+}
+
+.hero .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-content {
+    flex: 1;
+    padding-right: 40px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn-main {
+    background-color: var(--gold);
+    color: var(--text-color);
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 700;
+    margin-right: 15px;
+}
+
+.btn-sub {
+    background-color: transparent;
+    color: var(--green);
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 700;
+    border: 2px solid var(--green);
+}
+
+.hero-image img {
+    max-width: 500px;
+    border-radius: 10px;
+}
+
+/* Grid System */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.card, .course-card, .testimonial-card, .price-card {
+    background: var(--white);
+    padding: 30px;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover, .course-card:hover {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Video Section */
+.video-section {
+    text-align: center;
+    padding: 60px 0;
+}
+
+.video-placeholder {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto 30px;
+}
+
+.video-placeholder img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.play-btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: var(--gold);
+    color: var(--white);
+    font-size: 40px;
+    width: 80px;
+    height: 80px;
+    line-height: 80px;
+    border-radius: 50%;
+    text-decoration: none;
+}
+
+/* Pricing Section */
+.price-card {
+    border: 2px solid #eee;
+}
+
+.price-card.popular {
+    border: 2px solid var(--gold);
+    position: relative;
+    transform: scale(1.05);
+}
+
+.badge {
+    position: absolute;
+    top: -15px;
+    right: 20px;
+    background: var(--gold);
+    color: var(--white);
+    padding: 5px 15px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.price {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--green);
+}
+
+.price-card ul {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+}
+
+.price-card ul li {
+    margin-bottom: 10px;
+}
+
+.btn-price {
+    background-color: var(--green);
+    color: var(--white);
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+/* Social Media Section */
+.social-media {
+    background-color: var(--light-gray);
+    padding: 60px 0;
+    text-align: center;
+}
+
+.social-links a img {
+    width: 40px;
+    margin: 0 15px;
+    transition: 0.3s;
+}
+
+.social-links a img:hover {
+    transform: scale(1.2);
+}
+
+/* Footer */
+footer {
+    background-color: var(--green);
+    color: var(--white);
+    text-align: center;
+    padding: 30px 0;
+}
+
+footer a {
+    color: var(--white);
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero .container {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+    .hero-content {
+        padding-right: 0;
+        margin-top: 30px;
+    }
+    .hero h1 {
+        font-size: 36px;
+    }
+    .hero-btns {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+    .btn-main, .btn-sub {
+        margin-right: 0;
+    }
+    .price-card.popular {
+        transform: scale(1);
+        margin: 20px 0;
+    }
+}
